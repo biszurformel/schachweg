@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17181b">
+<title>Schachweg</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <nav class="side" id="nav">
+    <div class="logo"><svg viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#7fc34d"/><g transform="translate(14 8) scale(.72)" fill="#10200a"><path d="M30 77 C30 66 34 60 42 54 C36 54 31 58 27 62 C22 64 17 60 19 55 C23 46 30 38 34 30 C35 25 36 20 40 16 L43 22 C46 19 50 17 54 16 L54 22 C66 26 74 40 72 56 C71 64 70 70 70 77 z"/><path d="M22 88 h56 a4 4 0 0 0 4-4 v-3 a4 4 0 0 0-4-4 H22 a4 4 0 0 0-4 4 v3 a4 4 0 0 0 4 4z"/></g></svg>Schachweg</div>
+    <button class="navbtn" data-r="start"><span class="ic">🏠</span><span class="lbl">Heute</span></button>
+    <button class="navbtn" data-r="lernen"><span class="ic">🎓</span><span class="lbl">Lernen</span></button>
+    <button class="navbtn" data-r="raetsel"><span class="ic">🧩</span><span class="lbl">Rätsel</span><span class="dot hidden" id="dot-raetsel"></span></button>
+    <button class="navbtn" data-r="eroeffnungen"><span class="ic">📖</span><span class="lbl">Eröffnungen</span><span class="dot hidden" id="dot-eroeffnungen"></span></button>
+    <button class="navbtn" data-r="spielen"><span class="ic">♟️</span><span class="lbl">Spielen</span></button>
+    <button class="navbtn" data-r="analyse"><span class="ic">📈</span><span class="lbl">Analyse</span></button>
+  </nav>
+  <main id="main"></main>
+</div>
+<script src="chess-core.js"></script>
+<script src="engine.js"></script>
+<script src="openings.js"></script>
+<script src="lessons.js"></script>
+<script src="board.js"></script>
+<script src="coach.js"></script>
+<script src="app.js"></script>
+<script src="ui-lernen.js"></script>
+<script src="ui-raetsel.js"></script>
+<script src="ui-eroeffnungen.js"></script>
+<script src="ui-spielen.js"></script>
+<script src="ui-analyse.js"></script>
+<script>App.start();</script>
+</body>
+</html>
